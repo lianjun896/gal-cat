@@ -1,0 +1,24 @@
+{
+    "expansion": false,
+    "google_play_key": null,
+    "google_play_salt": null,
+    "heap_size": "3",
+    "icon_name": "\u732b\u3001\u4ee3\u7801\u4e0e\u590f\u5929",
+    "include_pil": false,
+    "include_sqlite": false,
+    "layout": null,
+    "name": "\u732b\u3001\u4ee3\u7801\u4e0e\u590f\u5929",
+    "numeric_version": 1,
+    "orientation": "sensorLandscape",
+    "package": "com.ly.cat",
+    "permissions": [
+        "VIBRATE",
+        "INTERNET"
+    ],
+    "source": false,
+    "store": "none",
+    "update_always": true,
+    "update_icons": true,
+    "update_keystores": true,
+    "version": "1.0"
+}
